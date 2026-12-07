@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7fb"><meta name="description" content="学伴：温和、个性化的小学数学 AI 学习教练">
+  <title>学伴 · AI 学习教练</title><link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="学伴首页"><span class="brand-mark">伴</span><span><b>学伴</b><small>AI 一对一学习教练</small></span></a>
+      <div class="profile"><div class="avatar">🌱</div><div><b>我的学习空间</b><small>小学数学 · 本机体验</small></div></div>
+      <nav aria-label="主导航">
+        <button class="nav-item active" data-view="home"><span>⌂</span>学习首页</button>
+        <button class="nav-item" data-view="learn"><span>✦</span>知识图谱</button>
+        <button class="nav-item" data-view="practice"><span>✎</span>今日练习</button>
+        <button class="nav-item" data-view="mistakes"><span>↻</span>错题复习</button>
+        <button class="nav-item" data-view="progress"><span>◷</span>学习报告</button>
+      </nav>
+      <div class="sidebar-bottom"><button class="nav-item" data-view="settings"><span>⚙</span>模型与设置</button><div class="privacy-note">🔒 学习记录仅保存在这台电脑</div></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="menuToggle" aria-label="打开菜单">☰</button><div class="crumb">小学数学 <span>›</span> <b id="pageTitle">学习首页</b></div><div class="top-actions"><span class="local-badge"><i></i> 本地学习空间</span><button class="icon-btn" id="helpBtn" aria-label="帮助" title="帮助">?</button></div></header>
+      <div class="content" id="content"></div>
+      <footer>学伴 AI 学习教练 · 演示版 <span>学习建议仅供辅助，请结合教师与家长指导</span></footer>
+    </main>
+  </div>
+  <button class="assistant-launcher" id="assistantLauncher" aria-label="打开学伴 AI 助手" title="拖动我，或点击聊天">✨</button>
+  <section class="assistant-panel hidden" id="assistantPanel" aria-label="AI 学习助手">
+    <header class="assistant-head" id="assistantDrag"><div><b>✨ 学伴小教练</b><small>先想一想，我们一起找到答案</small></div><button id="assistantClose" aria-label="关闭助手">×</button></header>
+    <div class="chat-log" id="chatLog"><div class="bubble bot">嗨！今天想学点什么？你可以问我知识点，也可以让我给你一个小提示 🌟</div></div>
+    <div class="quick-prompts"><button data-prompt="给我推荐一个今天适合复习的知识点">推荐复习</button><button data-prompt="请用简单的例子讲解当前知识点">简单讲讲</button></div>
+    <form id="chatForm" class="chat-form"><input id="chatInput" aria-label="输入问题" placeholder="说说你卡在哪里…" maxlength="4000"><button type="submit" aria-label="发送">↑</button></form>
+    <small class="chat-disclaimer">AI 可能出错；重要内容请核对。不要输入真实姓名、电话等隐私。</small>
+  </section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Learning Topic",
+  "type": "object",
+  "required": ["id", "subject", "grade", "unit", "title", "objective", "prerequisites", "editionTags", "evidence", "reviewStatus"],
+  "properties": {
+    "id": {"type":"string","pattern":"^[a-z0-9-]+$"},
+    "subject": {"type":"string"},
+    "grade": {"type":"string","pattern":"^G[1-6]$"},
+    "unit": {"type":"string"},
+    "title": {"type":"string","minLength":1},
+    "objective": {"type":"string","minLength":1},
+    "prerequisites": {"type":"array","items":{"type":"string"},"uniqueItems":true},
+    "editionTags": {"type":"array","items":{"enum":["人教版","苏教版","北师大版"]}},
+    "evidence": {"type":"string"},
+    "reviewStatus": {"enum":["draft","demo","reviewed","published"]}
+  },
+  "additionalProperties": false
+}

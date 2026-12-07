@@ -1,0 +1,1 @@
+MIT License placeholder is intentionally not added: repository currently has no declared license. The repository owner should choose and add an appropriate license before redistributing this project. Third-party textbook/question rights are separate and must be cleared independently.

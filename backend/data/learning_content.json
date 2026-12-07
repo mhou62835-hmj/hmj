@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "demo-0.1.0",
+  "notice": "Original demo content only; not a complete or officially endorsed curriculum. Edition labels are sample metadata, not endorsement.",
+  "topics": [
+    {"id":"math-g1-count-10","subject":"数学","grade":"G1","unit":"数与运算","title":"10以内数的认识与比较","objective":"能读写0至10并比较数的大小。","prerequisites":[],"editionTags":["人教版","苏教版","北师大版"],"evidence":"项目原创学习目标示例","reviewStatus":"demo"},
+    {"id":"math-g1-add-10","subject":"数学","grade":"G1","unit":"数与运算","title":"10以内加减法","objective":"能用数的组成解释10以内加减法。","prerequisites":["math-g1-count-10"],"editionTags":["人教版","苏教版","北师大版"],"evidence":"项目原创学习目标示例","reviewStatus":"demo"},
+    {"id":"math-g2-add-100","subject":"数学","grade":"G2","unit":"数与运算","title":"两位数加减两位数","objective":"能理解数位意义并完成两位数加减。","prerequisites":["math-g1-add-10"],"editionTags":["人教版","苏教版","北师大版"],"evidence":"项目原创学习目标示例","reviewStatus":"demo"},
+    {"id":"math-g3-multiply","subject":"数学","grade":"G3","unit":"数与运算","title":"乘法的意义与口诀","objective":"理解几个相同加数的和可以用乘法表示。","prerequisites":["math-g2-add-100"],"editionTags":["人教版","苏教版","北师大版"],"evidence":"项目原创学习目标示例","reviewStatus":"demo"},
+    {"id":"math-g4-fraction","subject":"数学","grade":"G4","unit":"数与运算","title":"分数的初步认识","objective":"理解平均分及分数表示部分与整体的关系。","prerequisites":["math-g3-multiply"],"editionTags":["人教版","苏教版","北师大版"],"evidence":"项目原创学习目标示例","reviewStatus":"demo"},
+    {"id":"math-g5-decimal","subject":"数学","grade":"G5","unit":"数与运算","title":"小数的意义与加减","objective":"理解小数表示十分之几、百分之几并进行简单加减。","prerequisites":["math-g4-fraction"],"editionTags":["人教版","苏教版","北师大版"],"evidence":"项目原创学习目标示例","reviewStatus":"demo"},
+    {"id":"math-g6-ratio","subject":"数学","grade":"G6","unit":"数与代数","title":"比的意义","objective":"理解比表示两个量之间的关系。","prerequisites":["math-g5-decimal"],"editionTags":["人教版","苏教版","北师大版"],"evidence":"项目原创学习目标示例","reviewStatus":"demo"}
+  ],
+  "questions": [
+    {"id":"q-count-01","topicId":"math-g1-count-10","prompt":"篮子里有4个苹果，又放进去3个，现在一共有几个？","choices":["6","7","8"],"answerIndex":1,"explanation":"从4开始再数3个：5、6、7，所以一共有7个。","difficulty":1,"source":"项目原创演示题","licenseStatus":"original-demo","reviewStatus":"demo"},
+    {"id":"q-add-01","topicId":"math-g1-add-10","prompt":"小明有8张贴纸，送给同学3张，还剩几张？","choices":["5","6","11"],"answerIndex":0,"explanation":"送出表示减少，用8减3。可以从8往回数3步：7、6、5。","difficulty":1,"source":"项目原创演示题","licenseStatus":"original-demo","reviewStatus":"demo"},
+    {"id":"q-add-100-01","topicId":"math-g2-add-100","prompt":"计算 34 + 25，先说说个位和十位分别怎样计算。","choices":["59","69","58"],"answerIndex":0,"explanation":"个位4+5=9，十位3个十+2个十=5个十，合起来是59。","difficulty":1,"source":"项目原创演示题","licenseStatus":"original-demo","reviewStatus":"demo"},
+    {"id":"q-mult-01","topicId":"math-g3-multiply","prompt":"每盒彩笔有4支，3盒一共有多少支？哪种算式表示得最简洁？","choices":["4+3=7","4×3=12","4-3=1"],"answerIndex":1,"explanation":"3个4相加是4+4+4=12，也可以写成4×3=12。","difficulty":1,"source":"项目原创演示题","licenseStatus":"original-demo","reviewStatus":"demo"},
+    {"id":"q-frac-01","topicId":"math-g4-fraction","prompt":"把一个蛋糕平均分成4份，取其中1份，用哪个分数表示？","choices":["1/4","4/1","1/3"],"answerIndex":0,"explanation":"平均分成4份，取其中1份，分数是四分之一，写作1/4。","difficulty":1,"source":"项目原创演示题","licenseStatus":"original-demo","reviewStatus":"demo"},
+    {"id":"q-decimal-01","topicId":"math-g5-decimal","prompt":"0.3 + 0.4 等于多少？可以把它想成几十分之几？","choices":["0.7","0.34","0.12"],"answerIndex":0,"explanation":"3个十分之一加4个十分之一是7个十分之一，即0.7。","difficulty":1,"source":"项目原创演示题","licenseStatus":"original-demo","reviewStatus":"demo"},
+    {"id":"q-ratio-01","topicId":"math-g6-ratio","prompt":"红球有2个、蓝球有3个，红球与蓝球个数的比是多少？","choices":["2:3","3:2","2:5"],"answerIndex":0,"explanation":"比按比较顺序书写，红球数比蓝球数是2:3。","difficulty":1,"source":"项目原创演示题","licenseStatus":"original-demo","reviewStatus":"demo"}
+  ]
+}
